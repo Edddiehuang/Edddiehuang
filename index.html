@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>貪吃蛇遊戲 - Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🐍 貪吃蛇遊戲</h1>
+            <div class="score-board">
+                <div class="score">
+                    <span class="label">分數：</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="high-score">
+                    <span class="label">最高分：</span>
+                    <span id="high-score">0</span>
+                </div>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+        <div class="controls">
+            <button id="startBtn" class="btn btn-primary">開始遊戲</button>
+            <button id="pauseBtn" class="btn btn-secondary" disabled>暫停</button>
+            <button id="restartBtn" class="btn btn-secondary">重新開始</button>
+        </div>
+
+        <div class="instructions">
+            <h3>遊戲說明</h3>
+            <ul>
+                <li>使用方向鍵 ⬆️ ⬇️ ⬅️ ➡️ 控制蛇的移動</li>
+                <li>吃到紅色食物可以增加長度和分數</li>
+                <li>不要撞到牆壁或自己的身體</li>
+                <li>按空白鍵可以暫停/繼續遊戲</li>
+            </ul>
+        </div>
+
+        <div id="gameOver" class="game-over hidden">
+            <div class="game-over-content">
+                <h2>遊戲結束！</h2>
+                <p>你的分數：<span id="finalScore">0</span></p>
+                <button id="playAgainBtn" class="btn btn-primary">再玩一次</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
